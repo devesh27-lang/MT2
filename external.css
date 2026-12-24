@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    text-align: center;
+}
+
+
+.logo {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin: 15px;
+}
+
+h1 {
+    color: #444;
+    
+    font-weight: normal;
+    margin-top: 10px;
+}
+
+desc {
+    font-size: 10px;
+    color: gray;
+    margin: 15px;
+}
+
+.line {
+    width: 90%;
+    height: 2px;
+    background-color: #963c65;
+    margin: 20px auto;
+}
+
+
+.faculty-box {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 50px auto;
+}
+
+
+.card1 {
+    width: 190px;
+    padding: 15px;
+    border-radius: 10px;
+
+    background: linear-gradient(
+        to bottom,
+        #eaf4ff 0%,
+        #eaf4ff 53%,
+        #ffe0b5 53%,
+        #ffe0b5 100%
+    );
+
+    box-shadow: 0 4px 8px lightgray;
+}
+
+.card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 12px;
+}
+
+.card h3 {
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+.card p {
+    font-size: 11px;
+    color: #555;
+    margin: 8px 0;
+}
+
+h2 {
+    background-color: black;
+    color: white;
+    border-radius: 7px;
+}
